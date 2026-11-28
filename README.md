@@ -1,6 +1,6 @@
 # Campus Marketplace - Service C: Requests, Messaging and Reports
 
-This is Mostafa Makram's (249032) individual work for Team 21, Campus Marketplace, Service C: Requests, Messaging and Reports.
+Mostafa Makram's (249032) individual work for Team 21, Campus Marketplace, Service C: Requests, Messaging and Reports.
 
 It contains only the files I wrote. The full working app is in the team repo
 https://github.com/Sama-bleh/campus-marketplace (branch `mostafa`, merged into `main` by pull request #2).
